@@ -1,7 +1,7 @@
 Other databases similar to ours:
 * MemSQL
 * VoltDB
-* SQLite
+* [SQLite](https://www.sqlite.org/docs.html)
 
 Testing suites:
 * [SQLLogicTest(SLT)](http://www.sqlite.org/sqllogictest/doc/trunk/about.wiki)
