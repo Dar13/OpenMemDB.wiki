@@ -10,4 +10,5 @@ OpenMemDB is an open-source (MIT license) implementation of a non-blocking, in-m
 An ANSI SQL compliant, performant, and wait-free database engine.
 
 ## Developers
-Check out the [Resources](resources) page!
+Explanation of some decisions as well as internal design of the DBMS data objects can be found on the [Internals](internals) page.
+Also make sure to check out the [Resources](resources) page as you get up to speed or want ideas on features to integrate into the project.
