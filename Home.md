@@ -12,7 +12,8 @@ An ANSI SQL compliant, performant, and wait-free database engine.
 ## Developers
 Explanation of some decisions as well as internal design of the DBMS data objects can be found on the [Internals](internals) page.
 Also make sure to check out the [Resources](resources) page as you get up to speed or want ideas on features to integrate into the project.
-### Quick-build
+
+##### Quick-build
 1. Pull the repo
   1. git checkout experiment_hw
 2. git submodule init
