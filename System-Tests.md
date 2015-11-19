@@ -17,7 +17,8 @@ This where the testing plan for this project is detailed.
 ### Data Store
 * Access speed benchmark (regression tests) [ NOT IMPLEMENTED ]
 * Query evaluation speed benchmark [ NOT IMPLEMENTED ]
-* Throughput on contested tables (multiple readers & writers) [ NOT IMPLEMENTED ]
+* Throughput on contested tables [ NOT IMPLEMENTED ]
+  * Many readers and writers on a single table
   * This tests Tervel's ability to manage many threads
 * Cache coherency/efficiency benchmark [ NOT IMPLEMENTED ]
   * This can be measured using cachegrind
