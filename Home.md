@@ -20,9 +20,6 @@ Also make sure to check out the [Resources](resources) page as you get up to spe
 3. git submodule update
 4. install gflags with headers
   4. confirm gflags is version 2.1+
-5. cd to Tervel/tervel/tests
-6. make allTervel
-7. Cry at warnings (VERY IMPORTANT)
-8. cd ../../../database
-9. make
-10. ./openmemdb
+7. cd to the database directory
+8. make -j4
+9. ./openmemdb
