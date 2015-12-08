@@ -13,6 +13,7 @@ This where the testing plan for this project is detailed.
 * Tokenizer / parser accuracy test (regression tests) [ NOT IMPLEMENTED ]
 * Parser speed benchmark [ NOT IMPLEMENTED ]
 * Query plan accuracy test (regression tests) [ NOT IMPLEMENTED ]
+* Query execution speed benchmark [ NOT IMPLEMENTED ]
 
 ### Data Store
 * Access speed benchmark (regression tests) [ NOT IMPLEMENTED ]
