@@ -1,7 +1,7 @@
 OpenMemDB plans to implement the following features:
 * CRUD-style queries (CREATE TABLE, INSERT, SELECT, UPDATE, DELETE, DROP TABLE)
 * Table constraints (PRIMARY KEY, NOT NULL, DEFAULT, FOREIGN KEY, UNIQUE, AUTO_INCREMENT)
-* Limited Datatypes (INTEGER, BOOLEAN, CHAR/VARCHAR, FLOAT, DATE, TIME, TIMESTAMP)
+* Limited Datatypes (INTEGER, SMALLINT, BIGINT, BOOLEAN, FLOAT, DATE, TIME)
 * Joins(?)
 * Subqueries(tentatively), with EXISTS/NOT EXISTS contingent on this
 * WHERE, ORDER BY, GROUP BY, IN, BETWEEN, 
