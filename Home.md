@@ -15,7 +15,7 @@ Also make sure to check out the [Resources](resources) page as you get up to spe
 
 ##### Quick-build
 1. Pull the repo
-  1. git checkout experiment_hw
+  1. git checkout dev
 2. git submodule init
 3. git submodule update
 4. install gflags with headers
