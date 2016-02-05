@@ -12,3 +12,9 @@ Comparison operations:
  * Supported formats are HH, HH:MM, HH:MM:SS
 * Floats must not end with a period (e.g. 2. instead of 2.0)
 * Boolean values must be written as TRUE or FALSE
+
+### SQL Statement Syntax
+#### SELECT
+* All columns must be prefixed with their respective table (e.g. `SELECT A.x, A.y FROM A;`)
+* One table per query (This is due to technical challenges and time constraints)
+* Separate operators and terms in boolean expressions by a space (e.g. `SELECT A.x FROM A WHERE A.y = 1 AND A.z = 2;`)
