@@ -1,3 +1,5 @@
+Herlihy and Shavit's text _The Art of Multiprocessor Programming_ forms the basis of the concepts used when developing OpenMemDB.
+
 Other databases similar to ours:
 * MemSQL
 * VoltDB
