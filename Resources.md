@@ -1,6 +1,7 @@
 Other databases similar to ours:
 * MemSQL
 * VoltDB
+* Silo
 * [SQLite](https://www.sqlite.org/docs.html)
 
 Testing suites:
