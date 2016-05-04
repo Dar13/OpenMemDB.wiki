@@ -8,3 +8,9 @@ This page and its subpages will be dedicated to documenting best practices when 
 * Make sure that pop_back_only() and push_back_only() can not *ever* be called at the same time in different threads.
 
   * Reason: (???)
+
+## Hash Map
+* The key type must be the same as the hash of that type. (This may change, future work may change this).
+
+## Queue
+* Not typically provided with Tervel
