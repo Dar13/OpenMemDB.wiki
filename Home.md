@@ -13,7 +13,7 @@ A wait-free, in-memory database that implements a strict subset of SQL
 Explanation of some decisions as well as internal design of the DBMS data objects can be found on the [Internals](internals) page.
 Also make sure to check out the [Resources](resources) page as you get up to speed or want ideas on features to integrate into the project.
 
-##### Quick-build
+##### Quick-build & Run (debug)
 1. Pull the repo
   1. git checkout dev
 2. git submodule init
@@ -21,5 +21,5 @@ Also make sure to check out the [Resources](resources) page as you get up to spe
 4. install gflags with headers
   4. confirm gflags is version 2.1+
 7. cd to the database directory
-8. make -j4
+8. make -j
 9. ./openmemdb
